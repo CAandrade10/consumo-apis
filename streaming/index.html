@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Mini Catálogo de Streaming</title>
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #1c8ec0b1; color: white; padding: 20px; }
+        h1 { text-align: center; color: #f9f6f9e8; }
+        .catalogo { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; padding: 20px; }
+        .movie-card { background: #222; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 8px rgba(0,0,0,0.5); }
+        .movie-card img { width: 100%; height: auto; display: block; }
+        .movie-info { padding: 15px; }
+        .movie-info h3 { margin: 0 0 10px 0; font-size: 1.1rem; }
+        .movie-info p { font-size: 0.85rem; color: #aaa; line-height: 1.4; }
+    </style>
+</head>
+<body>
+
+    <h1>Películas Recomendadas</h1>
+    
+    <div class="catalogo" id="catalogo"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
